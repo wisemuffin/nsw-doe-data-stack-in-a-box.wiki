@@ -1,4 +1,3 @@
-# Data Modelling
 ## Model Structure
 Kimball-style warehouse
 
