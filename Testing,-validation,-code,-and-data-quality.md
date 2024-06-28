@@ -1,0 +1,46 @@
+
+
+testing data is `complex`! 🧠
+
+Types of testing and when do we test:
+
+testing during development
+- `type annotations` - to improve developer productivity
+- `schema validation` -
+- `unit testing` - quick tests limited to just one part of your code. Supports test as documentation.
+  - pytest - used to unit test pipeline logic
+  - 🚧 dbt unit test - used to test sql functions used in dbt data models
+
+testing code quality
+- we use `ruff` for python and `sqlfluff` for sql during our PRs.
+- code quality is assessed at 3 points in time (at each point we are trying to give you feedback as early as possible):
+  - when we save code `ruff` will format `.py` files on save. Currently cant do this with `sql-fluff` on `.sql` files when using dbt.
+  - when we commit we can run code quality test locally with `pre-commit`.
+  - when we make a pull request. This allows us to run all automated tests including code quality.
+- code quality covers:
+  - `linting`
+  - `imports`
+  - `formatting` for file types `.sql`, `.py`, `.yaml`
+
+testing during code review
+- `integration testing`
+- `unit testing` see notes from development.
+- `data quality`
+  - dbt tests
+  - 🚧 data diff
+- `schema validation`
+- `end to end testing`
+- `acceptance testing`
+
+testing during pipeline execution (we want to alert)
+- `schema validation` -
+- `data quality`
+  - dagster asset checks
+  - dbt data tests
+    - relationship tests from fact to dims
+    - For dimensions, we can test for the existence of the MD5('-1') (missing) dimension_id, and total row counts.
+    - 🚧 For facts, we can test to ensure the number of records/rows is not expanded due to incorrect granularity joins.
+
+operations after testing (also done during pipeline execution)
+  - 🚧 dagster+ `alerts` from annomily detection (this isnt free so wont be available in this soloution)
+  - 🚧 `anomily detection`
