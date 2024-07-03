@@ -2,7 +2,9 @@
 
 - check out scd_latest_state and scd_type 2 macros from gitlab
 - demos
-- trying this setup at scale - [duckdb and hugging face integration](https://duckdb.org/2024/05/29/access-150k-plus-datasets-from-hugging-face-with-duckdb.html)
+- trying this setup at scale 
+    - [duckdb and hugging face integration](https://duckdb.org/2024/05/29/access-150k-plus-datasets-from-hugging-face-with-duckdb.html)
+    - could try [airbyte faker](https://docs.airbyte.com/integrations/sources/faker)
 
 - docs make data vis more appearling like:
 <img width="802" alt="image" src="https://github.com/wisemuffin/nsw-doe-data-stack-in-a-box/assets/24627926/4f6f4086-86a8-495a-a9e9-719873c0ae16">
