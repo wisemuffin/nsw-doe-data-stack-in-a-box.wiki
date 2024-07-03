@@ -21,7 +21,23 @@
 - Separation of business logic and i/o with dagster i/o manager
 
 
+## Dagster+
+🚧
+  - for catalog [dagster+](https://www.youtube.com/watch?v=_Z4xxZYEQNs&t=5s)
+    - do this instead of openmetadata
+  - demos catalog and data reliability (insights) - asset checks.
+  - for orgs using data mesh architecture asset checks enable data contracts
+  - freshness checks
+  - schema changes
+  - demo - have this setup to run each day and show the issues you found over a month
+  - demo - branch deployments
+    - change tracking
+  - demo insights for operation observability allow all of us to understand and optimise reliability, cost and freshness
+
 
 ## debugging
 
 🚧 debuggin demo
+
+## Does this scale?
+🚧
