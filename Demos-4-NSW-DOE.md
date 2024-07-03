@@ -24,7 +24,8 @@
 ## Dagster+
 🚧
   - for catalog [dagster+](https://www.youtube.com/watch?v=_Z4xxZYEQNs&t=5s)
-    - do this instead of openmetadata
+    - do this instead of openmetadata. ❌ but catalog not included in dagster+ starter plan.
+
   - demos catalog and data reliability (insights) - asset checks.
   - for orgs using data mesh architecture asset checks enable data contracts
   - freshness checks
