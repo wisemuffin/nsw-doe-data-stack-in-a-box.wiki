@@ -1,38 +1,9 @@
 ### 🚧working on
 
-- update duckdb to 1.0, dbt dagster,evidence ect.
+- check out scd_latest_state and scd_type 2 macros from gitlab
+- demos
+- trying this setup at scale
 
-- metrics from dimensions e.g. ece and unis
-
-- dbt unit tests 🧱 waiting for 1.8 release and how if i need to wait for mother duck
-
-- if a upstream dependancy for dbt breaks then the whole of the dbt run fails.
-- in dev the missing_member_column() macro in sql doesnt seem to execute via the post hook.
-
-- ✅ move to dagster+
-  - for catalog [dagster+](https://www.youtube.com/watch?v=_Z4xxZYEQNs&t=5s)
-    - do this instead of openmetadata
-  - demos catalog and data reliability (insights) - asset checks.
-  - for orgs using data mesh architecture asset checks enable data contracts
-  - freshness checks
-  - schema changes
-  - demo - have this setup to run each day and show the issues you found over a month
-  - demo - branch deployments
-    - change tracking
-  - demo insights for operation observability allow all of us to understand and optimise reliability, cost and freshness
-
-- deployment CICD (dagster+ makes this easy)
-  - generate docs on merge for ERDs
-  - check metricflow config see `task mf_check`
-  - ✅ dbt data tests
-  - dbt unit tests
-  - dbt data freshness
-  - data diffs
-  - ✅ pytest
-  - ✅ sqlfluff
-  - ✅ that python rust package for python linting ect
-  - ✅ end to end test orchistration
-  - ✅ dagster teams and slack integration
 
 
 ### Help Wanted
@@ -54,21 +25,16 @@
 - sql tools for duckdb locks database [issue](https://github.com/evidence-dev/sqltools-duckdb-driver/issues/5).
 
 ### 🔙🪵backlog
-
-- tableau to motherduck - https://motherduck.com/docs/integrations/bi-tools/tableau/
-- check out scd_latest_state and scd_type 2 macros from gitlab
-- change all gif to be NSW based
-- python package manager uv is so much faster but cant use in taskfile. Explore this some more
-  - speed up codespace by using uv as a python package manager
+- update duckdb to 1.0, dbt dagster,evidence ect.
+- dbt unit tests 🧱 waiting for 1.8 release and how if i need to wait for mother duck
+- if a upstream dependancy for dbt breaks then the whole of the dbt run fails.
+- in dev the missing_member_column() macro in sql doesnt seem to execute via the post hook.
+- metrics from dimensions e.g. ece and unis
 - dbt unit tests (in preview in dbt core 1.8) want to add these soon but dont want to use 1.8 yet until duckdb and mother duck have been updated.
-- limitation, when dbt model fails all downstream fails (i.e. if have depency on any other dbt table). To investigate.
-- devcontainer load optimisation, could remove ipywidgets and pandas profiling
-- docs on taskfile
-- setup linting and formating with black - user Ruff
 - setup discussion on limitations with public datasets.
+- CICD add datafold now that i have setup athena? maybe hold off.
 - sensitive data demo [example](https://handbook.gitlab.com/handbook/business-technology/data-team/platform/dbt-guide/#sensitive-data)
 - demo [gdpr delete dbt macro](https://gitlab.com/gitlab-data/analytics/-/blob/master/transform/snowflake-dbt/macros/warehouse/gdpr_delete.sql)
-- integrated the mermaid diagram output with dbt docs and served it with repo pages
 - dbt defer - could do this with dbt cloud or altion
 
 
@@ -99,6 +65,21 @@
     - need to setup dagster test suite
 
 ### Done
+
+- deployment CICD (dagster+ makes this easy)
+  - generate docs on merge for ERDs
+  - check metricflow config see `task mf_check`
+  - ✅ dbt data tests
+  - ❌ dbt unit tests - will do once metricflow fixes csv headers
+  - dbt data freshness
+  - data diffs
+  - ✅ pytest
+  - ✅ sqlfluff
+  - ✅ that python rust package for python linting ect
+  - ✅ end to end test orchistration
+  - ✅ dagster teams and slack integration
+- Athena connection to s3
+- tableau to motherduck - https://motherduck.com/docs/integrations/bi-tools/tableau/.  have done this via S3 instead.
 - sqlfluff
 - evidence build site and host on static site (need to wait for mother duck)
   - [fixed] currently getting heap out of memory error. [Issue raised](https://github.com/evidence-dev/evidence/issues/1507)
