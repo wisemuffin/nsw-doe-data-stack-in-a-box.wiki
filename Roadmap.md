@@ -39,20 +39,9 @@
 
 - Slack LLM Chat Bot. As part of PR🚧 i have setup a LLM with open AI and an index that gets generated from the latest source documents on a schedule in Dagster. Currently the only way to message the chatbot is via a Dagster Sension 🚧. It would be really cool to get this chat bot integrated with our slack account.
 
-References:
-- [Slack Python Bolt](https://api.slack.com/tools/bolt-python) - shows how to setup Slack apps
 
 ### 🧱 Blocked
-- 🧱 migrate to new cese data hub - links still going to https://data.cese.nsw.gov.au
-- 🧱 dlt hub
-  - works in dev
-  - but in prod the dlt[motherduck] python lib only allows <0.10 after that need to change the pipeline param in the asset to mother duck depending on env.
-  - also excluding google and github dlt sources from dbt ci via `--exclude "+*github*+ +*google*+"`
 - 🧱 datafold cant connect to mother duck
-- evidence build site and host on static site (need to wait for mother duck)
-  - [fixed] currently getting heap out of memory error. [Issue raised](https://github.com/evidence-dev/evidence/issues/1507)
-  - note when deploying to evidence cloud need to put relative path as `/reports`
-- fix erd automation. Broken as manifest.json produced by dbt-core isnt matching [v11](https://schemas.getdbt.com/dbt/manifest/v11) thus dbt-parser is failing.
 - using jupyter notebooks as upstream data transformations in dagster as assets (all good if they are the last part of the dag). Keen an eye on this [thread](https://github.com/dagster-io/dagster/issues/10557). Also note its possible to do with Ops just not Assets yet for example `AssetsDefinition.from_op(my_asset_name)`
 - asset checks - anomily detection 🌿 feature/asset-checks
   - working on anomily detection. asset check in defintion file not supported yet in dagster
@@ -60,7 +49,6 @@ References:
 - dbt metrics via semantic layer using dbt cloud. 🧱 will need mother duck to accept v 0.10
 - dbt power user lineage no metrics and saved queries. Currently can only do this in dbt cloud.
 - motherduck not supported in dbt cloud yet.
-- dbt saved queries node is causing issues with dagster 🚧 TODO
 - dagster data quality - quarantine if fail asset checks. Currently no examples for this type of workflow.
 - dagster data quality - asset checks for partitions not supported yet
 - sql tools for duckdb locks database [issue](https://github.com/evidence-dev/sqltools-duckdb-driver/issues/5).
@@ -76,7 +64,6 @@ References:
 - limitation, when dbt model fails all downstream fails (i.e. if have depency on any other dbt table). To investigate.
 - devcontainer load optimisation, could remove ipywidgets and pandas profiling
 - docs on taskfile
-- sqlfluff
 - setup linting and formating with black - user Ruff
 - setup discussion on limitations with public datasets.
 - sensitive data demo [example](https://handbook.gitlab.com/handbook/business-technology/data-team/platform/dbt-guide/#sensitive-data)
@@ -112,6 +99,16 @@ References:
     - need to setup dagster test suite
 
 ### Done
+- sqlfluff
+- evidence build site and host on static site (need to wait for mother duck)
+  - [fixed] currently getting heap out of memory error. [Issue raised](https://github.com/evidence-dev/evidence/issues/1507)
+  - note when deploying to evidence cloud need to put relative path as `/reports`
+- fix erd automation. Broken as manifest.json produced by dbt-core isnt matching [v11](https://schemas.getdbt.com/dbt/manifest/v11) thus dbt-parser is failing.
+- migrate to new cese data hub - links still going to https://data.cese.nsw.gov.au
+- dlt hub
+  - works in dev
+  - but in prod the dlt[motherduck] python lib only allows <0.10 after that need to change the pipeline param in the asset to mother duck depending on env.
+  - also excluding google and github dlt sources from dbt ci via `--exclude "+*github*+ +*google*+"`
 - waiting on dagster release my pull request to fix issue
 - Motherduck upgrade to 0.10.X eta end of April
   - waiting on motherduck to 0.10.0 to get sql tools to work & backwards compatability of duckdb versions
