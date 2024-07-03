@@ -6,7 +6,9 @@
 
 - docs make data vis more appearling like:
 <img width="802" alt="image" src="https://github.com/wisemuffin/nsw-doe-data-stack-in-a-box/assets/24627926/4f6f4086-86a8-495a-a9e9-719873c0ae16">
-- docs this is a brilliant MDS with good docks too (shows how to run in multiple envs): 
+
+- docs this is a brilliant MDS with good docs too (shows how to run in multiple envs): 
+
 [nba-monte-carlo](https://github.com/matsonj/nba-monte-carlo)
 
 
