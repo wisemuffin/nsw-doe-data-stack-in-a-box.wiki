@@ -4,6 +4,10 @@
 - demos
 - trying this setup at scale
 
+- docs make data vis more appearling like:
+<img width="802" alt="image" src="https://github.com/wisemuffin/nsw-doe-data-stack-in-a-box/assets/24627926/4f6f4086-86a8-495a-a9e9-719873c0ae16">
+- docs this is a brilliant MDS with good docks too: 
+<img width="802" alt="image" src="https://github.com/wisemuffin/nsw-doe-data-stack-in-a-box/assets/24627926/e15696ea-990a-4ac3-afe0-ea0e5e4a4d51">
 
 
 ### Help Wanted
