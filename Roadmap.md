@@ -2,9 +2,6 @@
 
 - check out scd_latest_state and scd_type 2 macros from gitlab
 - demos
-- trying this setup at scale 
-    - [duckdb tpch](https://duckdb.org/docs/extensions/tpch.html)
-
 - docs make data vis more appearling like:
 <img width="802" alt="image" src="https://github.com/wisemuffin/nsw-doe-data-stack-in-a-box/assets/24627926/4f6f4086-86a8-495a-a9e9-719873c0ae16">
 
@@ -72,7 +69,8 @@
     - need to setup dagster test suite
 
 ### Done
-
+- trying this setup at scale 
+    - [duckdb tpch](https://duckdb.org/docs/extensions/tpch.html)
 - deployment CICD (dagster+ makes this easy)
   - generate docs on merge for ERDs
   - check metricflow config see `task mf_check`
