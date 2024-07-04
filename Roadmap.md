@@ -16,6 +16,7 @@
 
 
 ### 🧱 Blocked
+- 🧱 external materialisations with dbt-duckdb doesnt support incremental or snapshots. Team are waiting on Iceberg & Delta write capabilities before building this feature. [See writing to external files in dbt-duckdb](https://github.com/duckdb/dbt-duckdb)
 - 🧱 datafold cant connect to mother duck
 - using jupyter notebooks as upstream data transformations in dagster as assets (all good if they are the last part of the dag). Keen an eye on this [thread](https://github.com/dagster-io/dagster/issues/10557). Also note its possible to do with Ops just not Assets yet for example `AssetsDefinition.from_op(my_asset_name)`
 - asset checks - anomily detection 🌿 feature/asset-checks
