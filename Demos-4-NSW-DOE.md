@@ -41,7 +41,8 @@
 🚧 debuggin demo
 
 ## Does this scale?
-🚧
+🚧 https://github.com/wisemuffin/nsw-doe-data-stack-in-a-box/pull/29
+See duckdb running on single node limitations. 
 
 
 ## Example of how to do self serve with Tableau Pulse
