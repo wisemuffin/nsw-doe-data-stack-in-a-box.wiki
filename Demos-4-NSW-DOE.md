@@ -42,3 +42,10 @@
 
 ## Does this scale?
 🚧
+
+
+## Example of how to do self serve with Tableau Pulse
+
+🚧 add gif
+
+Liked tableau Pulse's ability to follow and unfollow metrics for self service. Still early days and hard to govern though.
