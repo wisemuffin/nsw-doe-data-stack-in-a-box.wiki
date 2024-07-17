@@ -9,6 +9,7 @@
 
 [nba-monte-carlo](https://github.com/matsonj/nba-monte-carlo)
 
+- automate data vis cicd by branch deployments with https://vercel.com/blog/protecting-deployments
 
 ### Help Wanted
 
