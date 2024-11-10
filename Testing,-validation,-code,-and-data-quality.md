@@ -1,15 +1,14 @@
+Testing data is `complex`! 🧠
 
+We do it to improve `data quality` thus building trust in our data.
 
-testing data is `complex`! 🧠
-
-Types of testing and when do we test:
+# Summary of the types of testing and when do we test:
 
 testing during development
 - `type annotations` - to improve developer productivity
-- `schema validation` -
 - `unit testing` - quick tests limited to just one part of your code. Supports test as documentation.
   - pytest - used to unit test pipeline logic
-  - 🚧 dbt unit test - used to test sql functions used in dbt data models
+  - dbt unit test - used to test sql functions used in dbt data models
 
 testing code quality
 - we use `ruff` for python and `sqlfluff` for sql during our PRs.
@@ -24,17 +23,19 @@ testing code quality
 
 testing during code review
 - `integration testing`
-- `unit testing` see notes from development.
+- `unit testing`
 - `data quality`
   - dbt tests
   - 🚧 data diff
-- `schema validation`
 - `end to end testing`
 - `acceptance testing`
 
 testing during pipeline execution (we want to alert)
-- `schema validation` -
+
 - `data quality`
+  - `data freshness`
+  - `data reconciliation` -  has all the required data been loaded in from source?
+  - `data contracts` / `schema validation`
   - dagster asset checks
   - dbt data tests
     - relationship tests from fact to dims
