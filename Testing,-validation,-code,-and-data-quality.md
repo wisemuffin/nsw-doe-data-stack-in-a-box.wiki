@@ -1,16 +1,15 @@
-Testing data is `complex`! 🧠
+> [!IMPORTANT]  
+> Why do we test? So we can improve `data quality` thus building trust in our data.
 
-We do it to improve `data quality` thus building trust in our data.
+# Types of testing and when do we test
 
-# Summary of the types of testing and when do we test:
-
-testing during development
+### testing during development
 - `type annotations` - to improve developer productivity
 - `unit testing` - quick tests limited to just one part of your code. Supports test as documentation.
   - pytest - used to unit test pipeline logic
   - dbt unit test - used to test sql functions used in dbt data models
 
-testing code quality
+### testing code quality
 - we use `ruff` for python and `sqlfluff` for sql during our PRs.
 - code quality is assessed at 3 points in time (at each point we are trying to give you feedback as early as possible):
   - when we save code `ruff` will format `.py` files on save. Currently cant do this with `sql-fluff` on `.sql` files when using dbt.
@@ -21,7 +20,7 @@ testing code quality
   - `imports`
   - `formatting` for file types `.sql`, `.py`, `.yaml`
 
-testing during code review
+### testing during code review
 - `integration testing`
 - `unit testing`
 - `data quality`
@@ -30,18 +29,17 @@ testing during code review
 - `end to end testing`
 - `acceptance testing`
 
-testing during pipeline execution (we want to alert)
+### testing during pipeline execution (we want to alert when data quality issues arise)
 
-- `data quality`
-  - `data freshness`
-  - `data reconciliation` -  has all the required data been loaded in from source?
-  - `data contracts` / `schema validation`
-  - dagster asset checks
+- `data freshness`
+- `data reconciliation` -  has all the required data been loaded in from source?
+- `data contracts` / `schema validation`
+  - dagster asset checks and type checking
   - dbt data tests
     - relationship tests from fact to dims
     - For dimensions, we can test for the existence of the MD5('-1') (missing) dimension_id, and total row counts.
     - 🚧 For facts, we can test to ensure the number of records/rows is not expanded due to incorrect granularity joins.
 
-operations after testing (also done during pipeline execution)
+### operations after testing (also done during pipeline execution)
   - 🚧 dagster+ `alerts` from annomily detection (this isnt free so wont be available in this soloution)
   - 🚧 `anomily detection`
