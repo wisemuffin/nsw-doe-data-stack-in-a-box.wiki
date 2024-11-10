@@ -3,8 +3,8 @@
 Data contracts provides a testable interface. With contracts we can improve data quality by have expectations of what data we should receive and when.
 
 How it works:
-- use data contracts in dlt to check data is correct before data is loaded into the raw tables.
-- use dbt-expectations for data quality checks after raw data has been ingested
+- use data contracts in dlt or pandera to check data is correct before data is loaded into the raw tables. dlt and dagster integration is a bit clunky for type checking. Pandera works well with dagster types.
+- use dbt-expectations for data quality checks after raw data has been ingested. Integrates well with dagster asset checks.
 
 ## Testing with data contracts before raw tables loaded 🚧 Future State
 
