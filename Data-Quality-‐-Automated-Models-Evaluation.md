@@ -1,4 +1,4 @@
-#  Data model quality
+#  Automated Models Evaluation
 
 We run dbt's project evaluator during CICD which highlights areas of a dbt project that are misaligned with dbt Labs' best practices. Specifically, this package tests for:
 
