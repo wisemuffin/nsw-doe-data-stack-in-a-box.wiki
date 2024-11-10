@@ -28,6 +28,7 @@
   - 🚧 data diff
 - `end to end testing`
 - `acceptance testing`
+- `data model quality` - are we applying our data modeling standards 
 
 ### testing during pipeline execution (we want to alert when data quality issues arise)
 
